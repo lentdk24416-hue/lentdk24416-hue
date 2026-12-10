@@ -2,9 +2,9 @@
 
 **Management Information Systems student · University of Economics and Law, VNU-HCM**
 
-I am a third-year student in Management Information Systems (Digital Business & AI track). Through coursework and team projects, I have worked across the full path from a business problem to a working solution: analysing processes and requirements, designing databases, preparing and analysing data, and building reporting and automation tools.
+I am a third-year Management Information Systems student specialising in Digital Business & AI. Through university projects, I have taken business problems through to working solutions: analysing processes, gathering requirements, designing databases, building reports, automating workflows.
 
-I enjoy work that connects business needs with data and technology. I am currently looking for internship opportunities in Ho Chi Minh City.
+My work sits where business needs meet data. I am currently seeking an internship in Ho Chi Minh City.
 
 ## Projects on GitHub
 
@@ -22,7 +22,7 @@ Other projects, including dashboards, machine learning forecasting, system analy
 | Business analysis | Requirements analysis, BPMN process modelling, UML, user stories, test case design |
 | Data and databases | SQL Server (T-SQL), database design, Excel modelling, Python (pandas), Power BI |
 | Automation and AI | n8n workflows, Gemini API, machine learning with scikit-learn |
-| Languages | Vietnamese (native), English (IELTS 6.0) |
+| English | IELTS 6.0 |
 
 ## Contact
 
